@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Description }}">
+<meta property="og:title" content="{{ .Site.Title }}">
+<meta property="og:description" content="{{ .Description }}">
+<meta property="og:image" content="{{ "images/cover.jpg" | absURL }}">
+<link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body>
+<header>
+  <div class="bar wrap">
+    <strong>Sigma 400</strong>
+    <nav><a href="#fleet">Fleet</a><a href="#racing">Racing</a><a href="#boat">The boat</a><a href="#contact">Contact</a></nav>
+  </div>
+  <img class="cover" src="{{ "images/cover.jpg" | relURL }}" width="2584" height="1030" alt="The Sigma 400 Intemperance at anchor below a wooded hillside">
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Where are the Sigma 400s now?</h1>
+    <div class="prose">{{ .Content }}</div>
+  </section>
+
+  <section id="fleet">
+    <h2>The fleet</h2>
+    <p class="lead">We have names for {{ len hugo.Data.boats }} boats. Those with a dated sighting come first. A question mark means we are not sure.</p>
+    <table>
+      <thead><tr><th scope="col">Boat</th><th scope="col">Sail no.</th><th scope="col">Last known location</th><th scope="col">Last seen</th><th scope="col">What we know</th></tr></thead>
+      <tbody>
+      {{ range hugo.Data.boats }}
+      <tr>
+        <th scope="row">{{ .name }}{{ with .former }}<span class="sub">formerly {{ delimit . ", " }}</span>{{ end }}</th>
+        <td data-label="Sail no."{{ if not .sail }} class="none"{{ end }}>{{ .sail }}{{ with .hull }}<span class="sub">Boat no. {{ . }}</span>{{ end }}</td>
+        <td data-label="Location"{{ if not .location }} class="none"{{ end }}>{{ .location }}</td>
+        <td data-label="Last seen"{{ if not .seen }} class="none"{{ end }}>{{ .seen }}</td>
+        <td class="note{{ if not (or .note .built .source) }} none{{ end }}">{{ with .built }}Built {{ . }}. {{ end }}{{ .note }}{{ if .source }} <a href="{{ .source }}">{{ .source_name }}</a>{{ end }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Can you solve these?</h2>
+    <p class="lead">Boats we have come across but cannot match to the list.</p>
+    <dl class="mysteries">
+      {{ range hugo.Data.mysteries }}<div><dt>{{ .title }}</dt><dd>{{ .text }}{{ with .link }} <a href="{{ . }}">See the advert</a>{{ end }}</dd></div>{{ end }}
+    </dl>
+  </section>
+
+  <section id="racing">
+    <h2>On the race course</h2>
+    <ol class="races">
+      {{ range hugo.Data.races }}<li><span class="year">{{ .year }}</span><div><h3>{{ .race }}</h3><p>{{ .text }} <a href="{{ .source }}">Source</a></p></div></li>{{ end }}
+    </ol>
+  </section>
+
+  <section id="boat">
+    <h2>The boat</h2>
+    <dl class="specs">
+      <div><dt>Length overall</dt><dd>12.3 m <span>40 ft 3 in</span></dd></div>
+      <div><dt>Waterline</dt><dd>10.2 m <span>33 ft 4 in</span></dd></div>
+      <div><dt>Beam</dt><dd>3.9 m <span>12 ft 9 in</span></dd></div>
+      <div><dt>Draft</dt><dd>2.3 m <span>7 ft 6 in</span></dd></div>
+      <div><dt>Displacement</dt><dd>8,618 kg <span>19,000 lb</span></dd></div>
+      <div><dt>Ballast</dt><dd>3,200 kg <span>7,050 lb</span></dd></div>
+      <div><dt>Mainsail</dt><dd>45 m² <span>485 sq ft</span></dd></div>
+      <div><dt>Foresail</dt><dd>32.4 m² <span>348 sq ft</span></dd></div>
+    </dl>
+    <p>Fin keel, spade rudder, sloop rig. Humphreys design number 85. Figures from <a href="https://sailboat.guide/sigma-400">Sailboat Guide</a> and <a href="http://www.humphreysdesign.com/yacht-designs/sail/sigma-400/">Humphreys Yacht Design</a>.</p>
+    <h3>See and read more</h3>
+    <ul>
+      <li><a href="https://marcturner.photoshelter.com/image/I0000vFwSgMPjI0k">Sunrise racing at the Scottish Series</a> (photo)</li>
+      <li><a href="https://www.youtube.com/watch?v=60Xv1fbDWW4">Sigma 400 walk-through from Boatshed</a> (video)</li>
+      <li><a href="https://www.rittmanmead.com/blog/2018/01/real-time-yacht-performance/">Measuring a Sigma 400's real performance</a> (article)</li>
+      <li>Other Sigmas: <a href="http://sigma33.co.uk/">Sigma 33</a> and <a href="http://sigma38.co.uk/">Sigma 38</a></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Do you own one, or know where one is?</h2>
+    <p>Send us a name, a sail number, a photo or a correction. Every bit helps.</p>
+    <p><a class="mail" href="mailto:sigma400owners@gmail.com">sigma400owners@gmail.com</a></p>
+  </section>
+</main>
+<footer class="wrap">Sigma 400 Owners Site. Fleet list last reviewed December 2026.</footer>
+{{ partial "footer/ga.html" . }}
+</body>
+</html>

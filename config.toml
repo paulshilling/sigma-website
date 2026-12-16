@@ -1,7 +1,7 @@
-baseURL = "http://sigma400.com/"
-languageCode = "en-us"
+baseURL = "https://sigma400.com/"
+locale = "en-gb"
 title = "Sigma 400 Owners Site"
-theme = "ananke"
-canonifyURLs = true
-relativeURLs = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
 googleAnalytics = "G-J1SNP6KFLJ"

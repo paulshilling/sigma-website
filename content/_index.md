@@ -1,20 +1,8 @@
 ---
-title: "" 
-description: "Site developed to track the whereabouts of Sigma 400s. It's a starting point. Will include images and helpful information about the maintenance of these yachts."
-featured_image: "/images/cover.jpg"
+title: "Sigma 400 Owners Site"
+description: "Tracking down every Sigma 400: where the boats are now, what they were called and where they have raced."
 ---
 
-A Sigma 400 is a very fast cruiser racer of Rob Humphreys hull design based on the 1988 Whitbread Maxi “Rothmans”. She delivers spectacularly in heavy weather with balance, stability and no slamming.
+The Sigma 400 is a 40-foot cruiser-racer drawn by Rob Humphreys and built in Britain by Marine Projects from 1990. She is the only Sigma [not designed by David Thomas](https://www.pbo.co.uk/?p=104894), and her hull is said to draw on the Whitbread maxi *Rothmans*, another Humphreys design.
 
-[Humphreysdesign](http://www.humphreysdesign.com/yacht-designs/sail/sigma-400/)
-
-There were only about 25 of these made?
-
-{{< tomlTable "sample" >}}
-
-**Contact**
-
-If you know where they are now or have more details about the rest let us know. Thanks
-
-**email:** sigma400owners@gmail.com
-
+She is fast, balanced and at her best in heavy weather. She is also rare: we have seen figures of 20 and 25 boats built, and nobody seems to know for certain.

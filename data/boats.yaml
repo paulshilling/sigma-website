@@ -1,0 +1,63 @@
+# One entry per boat, most recent sighting first. Leave a field out if unknown.
+# seen: year of the last dated evidence. source/source_name: where that came from.
+- name: Sunrise
+  sail: GBR4754
+  location: Clyde, Scotland
+  seen: 2026
+  note: Scott Chalmers and family. Class 2 winner at West Highland Week in 2013 and 2016, and still on the entry list in 2026.
+  source: https://whyw.co.uk/list-of-entries/
+  source_name: West Highland Week entries
+- name: Intemperance
+  sail: GBR9328T
+  hull: S4015
+  former: [Hindsight, Jagga, Janey Mac II]
+  location: Brighton, England
+  seen: 2021
+  note: Paul and Val Shilling. Finished the 2017 Fastnet and started again in 2019 and 2021. New mast in 2008. As Jagga she was entered in the 2003 ARC.
+  source: https://rolexfastnetrace.com/files/results/2021/rfr-irc-overall02.html
+  source_name: Fastnet 2021 results
+- name: Thalia
+  sail: IRL733
+  location: Ireland (2017)
+  seen: 2017
+  note: Finished the 2017 Fastnet with Grant Kinsman. An earlier report put her in Denmark.
+  source: https://rolexfastnetrace.com/results/2017/rfr-irc-overall02.html
+  source_name: Fastnet 2017 results
+- name: Raging Bull
+  sail: IRL9666
+  location: Skerries, Ireland
+  seen: 2013
+  note: Matt Davis sailed her to back-to-back Irish Sea offshore (ISORA) titles, the second in 2011.
+  source: https://www.irishtimes.com/sport/lawless-adds-dbsc-cup-to-haul-1.613050
+  source_name: The Irish Times
+- name: Prime Evil of Maldon
+  sail: GBR9505R
+  location: South coast, England?
+  seen: 2011
+  note: John Wetton raced her with RORC from at least 2007 to 2011, including the 2011 Fastnet.
+  source: https://rolexfastnetrace.com/files/results/2011/ffio02.html
+  source_name: Fastnet 2011 results
+- name: Knubbel
+  built: 1993
+  location: Germany?
+  note: Sold through a Dutch broker, who described her as fully equipped for long-distance cruising.
+  source: https://vmgyachting.com/aanbod-jachten/190389/sigma-400/
+  source_name: VMG Yachting
+- name: Triptych
+  built: 1992
+  former: [Keep Smiling]
+  location: Dartmouth, England
+  note: Possibly the Welsh boat Keep On Smiling, Sigma 400 class winner in the 1998 Round Ireland.
+- name: Sea Dreamer
+  location: Northern Ireland
+  note: Unusual in having teak decks.
+- name: Sigmagic
+  location: Clyde, Scotland
+- name: Miss Behaving Again
+  former: [Pinocchio]
+  location: Croatia?
+- name: Dream Machine
+  note: Seen in a broker's video.
+  source: https://www.youtube.com/watch?v=9HNbYipRris
+  source_name: YouTube
+- name: Baiji
