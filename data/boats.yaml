@@ -7,6 +7,14 @@
   note: Scott Chalmers and family. Class 2 winner at West Highland Week in 2013 and 2016, and still on the entry list in 2026.
   source: https://whyw.co.uk/list-of-entries/
   source_name: West Highland Week entries
+- name: Sigmantra
+  sail: GBR9666
+  former: [Raging Bull, Barafundle of Mumbles]
+  location: Belfast Lough, Northern Ireland
+  seen: 2026
+  note: Johnny and Jamie Ritchie, entered for the 2026 Round Ireland. All three names raced under number 9666, so we believe they are one boat. As Raging Bull, Matt Davis sailed her to two Irish Sea (ISORA) titles in a row.
+  source: https://www.sailwave.com/results/huw/2024_Bangor_Regatta.htm
+  source_name: Bangor Regatta 2024
 - name: Intemperance
   sail: GBR9328T
   hull: S4015
@@ -16,6 +24,14 @@
   note: Paul and Val Shilling. Finished the 2017 Fastnet and started again in 2019 and 2021. New mast in 2008. As Jagga she was entered in the 2003 ARC.
   source: https://rolexfastnetrace.com/files/results/2021/rfr-irc-overall02.html
   source_name: Fastnet 2021 results
+- name: Trinculo
+  sail: IRL9400
+  former: [Trinculo of Howth]
+  location: Carrickfergus, Northern Ireland
+  seen: 2021
+  note: Used for sail training in 2021, when a trainee was told she was the 9th of 15 built. Raced from Howth by Michael Fleming in the 1990s and 2000s.
+  source: http://www.krist0ph3r.com/2021/
+  source_name: Trainee's blog
 - name: Thalia
   sail: IRL733
   location: Ireland (2017)
@@ -23,20 +39,26 @@
   note: Finished the 2017 Fastnet with Grant Kinsman. An earlier report put her in Denmark.
   source: https://rolexfastnetrace.com/results/2017/rfr-irc-overall02.html
   source_name: Fastnet 2017 results
-- name: Raging Bull
-  sail: IRL9666
-  location: Skerries, Ireland
-  seen: 2013
-  note: Matt Davis sailed her to back-to-back Irish Sea offshore (ISORA) titles, the second in 2011.
-  source: https://www.irishtimes.com/sport/lawless-adds-dbsc-cup-to-haul-1.613050
-  source_name: The Irish Times
+- name: Still Smiling
+  sail: GBR3929
+  location: Clyde, Scotland
+  seen: 2011
+  note: Ninth in the 2008 Three Peaks Yacht Race while on charter from Conwy, then raced on the Clyde. Possibly the earlier Keep On Smiling.
+  source: https://marcturner.photoshelter.com/image/I0000jqL0l7cjM2M
+  source_name: Scottish Series photo
 - name: Prime Evil of Maldon
   sail: GBR9505R
   location: South coast, England?
   seen: 2011
-  note: John Wetton raced her with RORC from at least 2007 to 2011, including the 2011 Fastnet.
+  note: Raced with RORC by Tony Bull in 2003, then by John Wetton from at least 2007 to 2011, including the 2011 Fastnet.
   source: https://rolexfastnetrace.com/files/results/2011/ffio02.html
   source_name: Fastnet 2011 results
+- name: Eclipse V
+  sail: GBR2455
+  seen: 2006
+  note: Raced with RORC by Jon Sanders in 2005 and 2006, including Cowes to St Malo.
+  source: https://www.rorc.org/files/raceresults/2006/cowesdinardstmalorace/ms0213.html
+  source_name: RORC 2006 results
 - name: Knubbel
   built: 1993
   location: Germany?
@@ -47,17 +69,26 @@
   built: 1992
   former: [Keep Smiling]
   location: Dartmouth, England
-  note: Possibly the Welsh boat Keep On Smiling, Sigma 400 class winner in the 1998 Round Ireland.
+  note: Her old name is close to Keep On Smiling, the 1998 Round Ireland class winner, but so is Still Smiling.
 - name: Sea Dreamer
   location: Northern Ireland
   note: Unusual in having teak decks.
 - name: Sigmagic
+  sail: K1401
   location: Clyde, Scotland
-- name: Miss Behaving Again
+  note: Listed in the 2026 Clyde handicap manual.
+  source: http://www.cyca-online.org.uk/pdfDocuments/All_Boats_by_Class_Name.pdf
+  source_name: Clyde handicap manual
+- name: Miss Behavin' Again
+  sail: 4003C
   former: [Pinocchio]
   location: Croatia?
+  note: Still listed in the 2026 Clyde handicap manual, so she may have sailed in Scotland.
+  source: http://www.cyca-online.org.uk/pdfDocuments/All_Boats_by_Class_Name.pdf
+  source_name: Clyde handicap manual
 - name: Dream Machine
-  note: Seen in a broker's video.
-  source: https://www.youtube.com/watch?v=9HNbYipRris
-  source_name: YouTube
+  sail: GBR2497L
+  note: Listed in the 2026 Clyde handicap manual.
+  source: http://www.cyca-online.org.uk/pdfDocuments/All_Boats_by_Class_Name.pdf
+  source_name: Clyde handicap manual
 - name: Baiji
